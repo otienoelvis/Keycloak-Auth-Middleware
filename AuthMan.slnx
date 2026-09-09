@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AuthMan.Api/AuthMan.Api.csproj" />
+    <Project Path="src/AuthMan.Application/AuthMan.Application.csproj" />
+    <Project Path="src/AuthMan.Contract/AuthMan.Contract.csproj" />
+    <Project Path="src/AuthMan.Domain/AuthMan.Domain.csproj" />
+    <Project Path="src/AuthMan.Events/AuthMan.Events.csproj" />
+    <Project Path="src/AuthMan.Infrastructure/AuthMan.Infrastructure.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,5 @@
+
+
+dotnet ef migrations add UserDateCreatedMigrations --project src/AuthMan.Infrastructure/AuthMan.Infrastructure.csproj --startup-project src/AuthMan.Api/AuthMan.Api.csproj --context ApplicationDbContext
+
+
